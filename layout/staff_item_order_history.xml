@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardOrder"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?android:attr/selectableItemBackground"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@color/white">
+
+        <!-- Baris 1: Order ID & Status -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:id="@+id/tvOrderId"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Order #R1234-567"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#4A2E1F"
+                android:maxLines="1"
+                android:ellipsize="end"/>
+
+            <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="COMPLETED"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="4dp"
+                android:background="#F3E5F5"
+                android:textColor="#9C27B0"/>
+        </LinearLayout>
+
+        <!-- Baris 2: Customer Name -->
+        <TextView
+            android:id="@+id/tvCustomerName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ahmad Bin Ali"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- Baris 3: Item Names - TUKAR DARI ITEM COUNT -->
+        <TextView
+            android:id="@+id/tvItemNames"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2x Latte, 1x Cappuccino, 1x Caramel Macchiato"
+            android:textSize="13sp"
+            android:textColor="#8B6B4D"
+            android:layout_marginBottom="4dp"
+            android:maxLines="2"
+            android:ellipsize="end"/>
+
+        <!-- Baris 4: Order Date -->
+        <TextView
+            android:id="@+id/tvOrderDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="20 Mar 2024, 15:30"
+            android:textSize="12sp"
+            android:textColor="#999999"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Baris 5: Total Amount -->
+        <TextView
+            android:id="@+id/tvTotalAmount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RM 45.90"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#4A2E1F"
+            android:gravity="end"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

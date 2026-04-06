@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F0E7">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#4A2E1F"
+        app:title="Manage Menu"
+        app:titleTextColor="#FFFFFF"
+        app:navigationIcon="@drawable/back_arrow"/>
+
+    <!-- Add Item Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAddItem"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_margin="16dp"
+        android:text="+ Add New Menu Item"
+        android:textColor="#FFFFFF"
+        app:cornerRadius="8dp"
+        android:backgroundTint="#4A2E1F"/>
+
+    <!-- Category Filter Container - SAMA macam customer punya -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <LinearLayout
+            android:id="@+id/categoryContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingVertical="8dp">
+
+            <!-- Category Buttons akan di-generate secara dynamic kat code nanti -->
+            <!-- Tapi untuk permulaan, letak contoh static dulu -->
+
+            <Button
+                android:id="@+id/btnAllItems"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="All Items"
+                android:backgroundTint="@color/black"
+                android:textColor="@color/white"
+                android:layout_marginEnd="8dp"
+                android:paddingHorizontal="16dp"
+                android:stateListAnimator="@null"/>
+
+            <Button
+                android:id="@+id/btnHotBeverage"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="Hot Beverages"
+                android:backgroundTint="@color/grey"
+                android:textColor="@color/black"
+                android:layout_marginEnd="8dp"
+                android:paddingHorizontal="16dp"
+                android:stateListAnimator="@null"/>
+
+
+            <Button
+                android:id="@+id/btnColdBeverages"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="@color/grey"
+                android:paddingHorizontal="16dp"
+                android:stateListAnimator="@null"
+                android:text="Cold Beverages"
+                android:textColor="@color/black" />
+
+            <Button
+                android:id="@+id/btnIceBlended"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="Ice Blended"
+                android:backgroundTint="@color/grey"
+                android:textColor="@color/black"
+                android:layout_marginEnd="8dp"
+                android:paddingHorizontal="16dp"/>
+
+            <Button
+                android:id="@+id/btnSmoothies"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="Smoothies"
+                android:backgroundTint="@color/grey"
+                android:textColor="@color/black"
+                android:layout_marginEnd="8dp"
+                android:paddingHorizontal="16dp"/>
+
+            <Button
+                android:id="@+id/btnSetNasi"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="Set Nasi"
+                android:backgroundTint="@color/grey"
+                android:textColor="@color/black"
+                android:layout_marginEnd="8dp"
+                android:paddingHorizontal="16dp"/>
+
+            <Button
+                android:id="@+id/btnNasiLemak"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="Nasi Lemak"
+                android:backgroundTint="@color/grey"
+                android:textColor="@color/black"
+                android:layout_marginEnd="8dp"
+                android:paddingHorizontal="16dp"/>
+
+            <Button
+                android:id="@+id/btnNoodleSeries"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="Noodle Series"
+                android:backgroundTint="@color/grey"
+                android:textColor="@color/black"
+                android:layout_marginEnd="8dp"
+                android:paddingHorizontal="16dp"/>
+
+            <Button
+                android:id="@+id/btnSidesSnacks"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:text="Sides and Snacks"
+                android:backgroundTint="@color/grey"
+                android:textColor="@color/black"
+                android:layout_marginEnd="8dp"
+                android:paddingHorizontal="16dp"/>
+
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Selected Category Label -->
+    <TextView
+        android:id="@+id/tvSelectedCategory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="All Items"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#4A2E1F"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- RecyclerView untuk menu items -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvMenuList"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="8dp"/>
+
+</LinearLayout>
